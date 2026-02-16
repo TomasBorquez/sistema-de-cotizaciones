@@ -21,10 +21,10 @@ la API lo permita
 ![Diagrama de Infra](./diagrama.png)
 
 ### Componentes
-**Load Balancer**: Distribuye requests, rate limit por IP/cliente
-**Reader Nodes (N)**: Leer cache, comparar cotizaciones, devolver la mejor (de 1 a 3 nodos dependiendo de la latencia de respuesta)
-**Quote Cache**: Almacen centralizado de cotizaciones frescas
-**Writer Node**: Un solo proceso que pollea proveedores y escribe al cache (un solo nodo)
+- **Load Balancer**: Distribuye requests, rate limit por IP/cliente
+- **Reader Nodes (N)**: Leer cache, comparar cotizaciones, devolver la mejor (de 1 a 3 nodos dependiendo de la latencia de respuesta)
+- **Quote Cache**: Almacen centralizado de cotizaciones frescas
+- **Writer Node**: Un solo proceso que pollea proveedores y escribe al cache (un solo nodo)
 
 ## 3. Estructura y Flujo del Programa
 ### Modelo de datos
